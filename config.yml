@@ -1,0 +1,22 @@
+# Everything here is made up. I had no company data.
+region: 100                 # km across, plant in the middle
+villages: 60
+straw: [700, 1900]          # tonnes each village can sell
+need: 150                   # tonnes the plant uses a day
+harvest: 25                 # harvest starts somewhere in these days (day 0 = 1 November)
+window: 18                  # days before a field is cleared for the next crop
+rain_in_harvest: 0.08       # share of harvest days too wet to collect
+trucks: 36
+load: 8                     # tonnes on a truck
+hours: 12                   # working hours a day
+speed: 30                   # km/h
+winding: 1.3                # road distance / straight distance
+turn: 1.0                   # hours to load and unload once
+depots: 6
+buffer: 10                  # days of straw kept at the plant when there are depots
+monsoon: [225, 335]         # days
+loss: {open: 0.0004, open_wet: 0.0030, covered: 0.0003, covered_wet: 0.0005}   # share lost per day
+spare: 1.12                 # buy this much more than one year's need
+mill: 30                    # tonnes of mill waste (such as husk) bought every day in the last plan
+cost: {straw: 1500, truck_hour: 900, touch: 120, cover: 90, depot: 1200000, mill: 4200}   # rupees
+years: 30
