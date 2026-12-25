@@ -4,7 +4,11 @@ Farmers clear their fields within about six weeks of harvest. A plant that runs 
 
 **[Open the district](https://harshpaswanpro.github.io/one-harvest-one-year/)**
 
-![A farming district during harvest: gold and cleared fields, some burnt ones with smoke, and a plant in the middle with a straw stack.](assets/straw.png)
+![A farming district at harvest from a small plane: golden fields, a steaming plant, covered barns and a line of straw trucks.](assets/harvest.jpg)
+
+Place six barns on the land, start the harvest and fly over a whole year: straw is collected or burnt, fields turn green, the monsoon comes, and the plant runs until the barns are empty.
+
+![The same district in the monsoon.](assets/monsoon.jpg)
 
 ## What it found
 
@@ -31,7 +35,7 @@ A plant that needs 150 tonnes a day, 36 trucks and 6 depots. Average of 30 simul
 - `src/straw/model.py` runs the district day by day. Each village has straw for 18 days after its harvest starts. Trucks go to the nearest open villages first and lose wet days.
 - Depots are placed with k-means clustering, written from scratch, so that each one sits in the middle of a group of villages.
 - Stacks lose a little straw every day, and more in the monsoon if they are open.
-- `web/` runs the same model in the browser. Tests check that it matches Python and that every tonne is accounted for.
+- `web/` runs the same model in the browser, over a 3D landscape made in code with three.js (`land.js`). “Barns” there are the depots here. Tests check that it matches Python and that every tonne is accounted for.
 
 ```
 pip install -e ".[dev]"
