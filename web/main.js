@@ -13,7 +13,7 @@ function simulate(p, spots, year = 1) { // one year, day by day, ready to be sho
   const c = conf(), log = [], r = run(c, year, p, spots, log), [v] = season(c, year), S = p === 'direct' ? [[0, 0]] : spots, info = v.map((q, i) => ({ start: q.start, end: q.start + c.window, t: q.tonnes })); return { p, r, log, info, spots: S, runs: log.map(l => l.fed >= c.need - .01), cover: p === 'covered' || p === 'mix' }
 }
 function scene(d) { // put one day of the simulated year into the picture
-  const s = sim, i = Math.min(364, Math.floor(d)), l = s.log[i]; if (!L) return; if (i !== shown) { shown = i; L.fields(d, s.info.map((q, k) => ({ ...q, left: l.left[k] / q.t }))); L.stacks(s.p === 'direct' ? [] : l.stock, l.store); if (i % 3 === 0) st.shadows() }
+  const s = sim, i = Math.min(364, Math.floor(d)), l = s.log[i]; if (!L) return; if (i !== shown) { shown = i; L.fields(d, s.info.map((q, k) => ({ ...q, left: l.left[k] / q.t }))); L.stacks(s.p === 'direct' ? [] : l.stock, l.store); if (i % 6 === 0) st.shadows() }
   const act = []; l.moves.slice(0, 60).forEach(([v, k], n) => { const a = v < 0 ? s.spots[k] : [VIL[v].x, VIL[v].y], b = v < 0 ? [0, 0] : s.spots[k]; for (let q = 0; q < (v < 0 ? 3 : 2); q++) act.push([a, b, n + q, r0(n * 7 + q) * 2]) }); L.trucks(act, t)
   const burn = s.info.map((q, k) => { const a = i - q.end, z = l.left[k] / q.t; return a >= 0 && a < 9 && z > .08 ? [VIL[k].x, VIL[k].y, Math.min(1, z * 1.3) * (1 - a / 12)] : null }).filter(Boolean), m = D.monsoon, w = Math.max(0, Math.min(1, (d - m[0]) / 9, (m[1] - d) / 9)), rainy = mode !== 'intro' && i < 43 && l.wet ? .6 : 0; L.air(t, burn, s.runs[i], Math.max(w, rainy), st.cam.position)
 }
