@@ -1,5 +1,7 @@
 # One harvest, one year
 
+> **How does a plant run all year on straw cut in six weeks?** Direct trips keep it running 245 days. Barns near the villages make it 320.
+
 Farmers clear their fields within about six weeks of harvest. A plant that runs on straw needs it all year. This project simulates a district with 60 villages and compares four plans for collecting the straw and keeping it. You can also place the storage depots yourself.
 
 **[Open the district](https://harshpaswanpro.github.io/one-harvest-one-year/)**
