@@ -51,3 +51,5 @@ Everything is made up (`config.yml`): the district, the villages, the harvest da
 The cost leaves out what a stopped plant costs, which is often the bigger number. The model also leaves out fire risk, baling machines and moisture limits, and it assumes that all uncollected straw is burnt.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
